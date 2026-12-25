@@ -73,6 +73,7 @@ Tools that shine at planning, approvals, and working together on posts — Looml
 | **ContentStudio** | Multi-Client Calendars | [contentstudio.io](https://contentstudio.io) | Drag-and-drop planner with internal and external approvals. |
 | **Planable** | Feedback Loops | [planable.io](https://planable.io) | Pixel-perfect previews with inline comments. |
 | **CoSchedule** | Marketing Calendars | [coschedule.com](https://coschedule.com) | Plan social, blog, and campaigns on one calendar. |
+| **Sofia** | Small Business Calendars | [sofia-post.com](https://www.sofia-post.com/en) | Teams can schedule posts from a photo library and compare engagement across networks. |
 | **Buffer** | Small Teams | [buffer.com](https://buffer.com) | Clean, simple queue-based scheduling. |
 | **StoryChief** | Content Marketing | [storychief.io](https://storychief.io) | Publish to blogs, social, and newsletters together. |
 | **Kontentino** | Agency Approvals | [kontentino.com](https://www.kontentino.com) | Client-friendly approval and mockup previews. |
